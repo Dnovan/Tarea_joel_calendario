@@ -1,0 +1,7 @@
+icons_launcher:
+  image_path: "assets/icons/halloween-party.png"  # Usa la ruta exacta de tu imagen
+  platforms:
+    android:
+      enable: true
+    ios:
+      enable: true
